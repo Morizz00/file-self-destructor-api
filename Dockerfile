@@ -25,9 +25,9 @@ COPY --from=builder /app/download.html .
 COPY --from=builder /app/styles.css .
 COPY --from=builder /app/script.js .
 
-EXPOSE 8080
+EXPOSE 8000
 
-ENV PORT=8080
+ENV PORT=8000
 
 CMD ["./main"]
 
